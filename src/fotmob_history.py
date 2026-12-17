@@ -192,10 +192,12 @@ def match_external_priors(
     """
     rows = []
 
-    for _, player in fallback_players.iterrows():
+    # Materialise records once; the per-pair identity algorithm is unchanged.
+    historical_records = external_history.to_dict("records")
+    for player in fallback_players.to_dict("records"):
         candidates = []
 
-        for _, hist in external_history.iterrows():
+        for hist in historical_records:
             scores = external_identity_score(
                 player["Player"],
                 player["Full Name"],

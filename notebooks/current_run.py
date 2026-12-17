@@ -56,11 +56,13 @@ if str(ROOT) not in sys.path:
 from src.data_loader import load_model
 from src.fpl_api import (
     fetch_current_players,
+    fetch_bootstrap,
     fetch_event_live,
     get_gameweek_state,
 )
 
-state = get_gameweek_state()
+bootstrap = fetch_bootstrap()
+state = get_gameweek_state(bootstrap)
 START_GW = int(state["planning_gw"])
 LAST_FINISHED_GW = int(state["last_finished_gw"])
 MAX_GW = min(38, START_GW + HORIZON_WEEKS - 1)
@@ -71,7 +73,7 @@ model_file = next(
 )
 
 model = load_model(model_file)
-current_players = fetch_current_players()
+current_players = fetch_current_players(bootstrap)
 team_hist_base = pd.read_csv(DATA / "team_strength_25_26.csv")
 
 print("Gameweek state:", state)
@@ -615,6 +617,7 @@ snapshot_path = save_projection_snapshot(
     xpts_horizon,
     prediction_dir=prediction_dir,
     start_gw=START_GW,
+    deadline_utc=next(e["deadline_time"] for e in bootstrap["events"] if e["id"] == START_GW),
 )
 print("Saved projection snapshot:", snapshot_path.relative_to(ROOT))
 

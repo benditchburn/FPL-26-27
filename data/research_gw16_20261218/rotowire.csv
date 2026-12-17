@@ -1,0 +1,221 @@
+Source,Team,Player Raw,Position Raw,Lineup Status,Predicted Starter,Matched Team,Player ID,Matched Player,Match Score
+RotoWire,Brentford,C. Kelleher,GK,Brentford Predicted Lineup,True,Brentford,82.0,Kelleher,0.96
+RotoWire,Brentford,K. Lewis-Potter,DL,Brentford Predicted Lineup,True,Brentford,86.0,Lewis-Potter,0.96
+RotoWire,Brentford,S. van den Berg,DC,Brentford Predicted Lineup,True,Brentford,85.0,Van den Berg,0.96
+RotoWire,Brentford,K. Ajer,DC,Brentford Predicted Lineup,True,Brentford,87.0,Ajer,0.96
+RotoWire,Brentford,M. Kayode,DR,Brentford Predicted Lineup,True,Brentford,88.0,Kayode,0.96
+RotoWire,Brentford,M. Sangare,DMC,Brentford Predicted Lineup,True,Brentford,565.0,M.Sangaré,1.0
+RotoWire,Brentford,V. Janelt,DMC,Brentford Predicted Lineup,True,Brentford,98.0,Janelt,0.96
+RotoWire,Brentford,J. Anthony,AML,Brentford Predicted Lineup,True,Brentford,105.0,Anthony,0.96
+RotoWire,Brentford,M. Damsgaard,AMC,Brentford Predicted Lineup,True,Brentford,96.0,Damsgaard,0.96
+RotoWire,Brentford,D. Ouattara,AMR,Brentford Predicted Lineup,True,Brentford,95.0,O.Dango,0.8333333333333334
+RotoWire,Brentford,Igor Thiago,FW,Brentford Predicted Lineup,True,Brentford,106.0,Thiago,0.96
+RotoWire,Newcastle United,L. Hornicek,GK,Newcastle United Predicted Lineup,True,Newcastle,567.0,Horníček,0.96
+RotoWire,Newcastle United,Lewis Hall,DL,Newcastle United Predicted Lineup,True,Newcastle,449.0,Hall,1.0
+RotoWire,Newcastle United,Dan Burn,DC,Newcastle United Predicted Lineup,True,Newcastle,448.0,Burn,1.0
+RotoWire,Newcastle United,Malick Thiaw,DC,Newcastle United Predicted Lineup,True,Newcastle,445.0,Thiaw,1.0
+RotoWire,Newcastle United,Lewis Miley,DR,Newcastle United Predicted Lineup,True,Newcastle,459.0,L.Miley,1.0
+RotoWire,Newcastle United,Jacob Ramsey,DMC,Newcastle United Predicted Lineup,True,Newcastle,456.0,J.Ramsey,1.0
+RotoWire,Newcastle United,Nico Gonzalez,DMC,Newcastle United Predicted Lineup,True,Newcastle,405.0,N.Gonzalez,0.96
+RotoWire,Newcastle United,H. Barnes,AML,Newcastle United Predicted Lineup,True,Newcastle,453.0,Barnes,0.96
+RotoWire,Newcastle United,Joelinton,AMC,Newcastle United Predicted Lineup,True,Newcastle,458.0,Joelinton,1.0
+RotoWire,Newcastle United,Jacob Murphy,AMR,Newcastle United Predicted Lineup,True,Newcastle,457.0,J.Murphy,1.0
+RotoWire,Newcastle United,M. Fernandez-Pardo,FW,Newcastle United Predicted Lineup,True,Newcastle,634.0,Fernandez-Pardo,0.96
+RotoWire,Manchester City,G. Donnarumma,GK,Manchester City Predicted Lineup,True,Man City,384.0,Donnarumma,0.96
+RotoWire,Manchester City,J. Gvardiol,DL,Manchester City Predicted Lineup,True,Man City,391.0,Gvardiol,0.96
+RotoWire,Manchester City,Marc Guehi,DC,Manchester City Predicted Lineup,True,Man City,388.0,Guéhi,1.0
+RotoWire,Manchester City,A. Khusanov,DC,Manchester City Predicted Lineup,True,Man City,393.0,Khusanov,0.96
+RotoWire,Manchester City,Matheus Nunes,DR,Manchester City Predicted Lineup,True,Man City,389.0,Matheus N.,1.0
+RotoWire,Manchester City,E. Anderson,DMC,Manchester City Predicted Lineup,True,Man City,481.0,Anderson,0.96
+RotoWire,Manchester City,A. Bouaddi,DMC,Manchester City Predicted Lineup,True,Man City,616.0,Bouaddi,0.96
+RotoWire,Manchester City,Jeremy Doku,AML,Manchester City Predicted Lineup,True,Man City,400.0,Doku,1.0
+RotoWire,Manchester City,E. Fernandez,AMC,Manchester City Predicted Lineup,True,Man City,155.0,Enzo,0.88
+RotoWire,Manchester City,I. Ndiaye,AMR,Manchester City Predicted Lineup,True,Man City,237.0,Ndiaye,0.96
+RotoWire,Manchester City,E. Haaland,FW,Manchester City Predicted Lineup,True,Man City,411.0,Haaland,0.96
+RotoWire,Hull City,K. Tzolakis,GK,Hull City Predicted Lineup,True,Hull City,572.0,Tzolakis,0.96
+RotoWire,Hull City,B. Norton-Cuffy,DL,Hull City Predicted Lineup,True,Hull City,638.0,Norton-Cuffy,0.96
+RotoWire,Hull City,Nobel Mendy,DC,Hull City Predicted Lineup,True,Hull City,586.0,Mendy,1.0
+RotoWire,Hull City,John Egan,DC,Hull City Predicted Lineup,True,Hull City,277.0,Egan,1.0
+RotoWire,Hull City,Semi Ajayi,DC,Hull City Predicted Lineup,True,Hull City,279.0,Ajayi,1.0
+RotoWire,Hull City,Lewie Coyle,DR,Hull City Predicted Lineup,True,Hull City,280.0,Coyle,1.0
+RotoWire,Hull City,L. Gourna-Douath,MC,Hull City Predicted Lineup,True,Hull City,589.0,Gourna-Douath,0.96
+RotoWire,Hull City,Regan Slater,MC,Hull City Predicted Lineup,True,Hull City,290.0,Slater,1.0
+RotoWire,Hull City,Matt Crooks,MC,Hull City Predicted Lineup,True,Hull City,289.0,Crooks,1.0
+RotoWire,Hull City,Sorba Thomas,FW,Hull City Predicted Lineup,True,Hull City,642.0,Thomas,1.0
+RotoWire,Hull City,Ilyas Ansah,FW,Hull City Predicted Lineup,True,Hull City,632.0,Ansah,1.0
+RotoWire,Leeds United,J. Trafford,GK,Leeds United Predicted Lineup,True,Leeds,385.0,Trafford,0.96
+RotoWire,Leeds United,Joe Rodon,DC,Leeds United Predicted Lineup,True,Leeds,329.0,Rodon,1.0
+RotoWire,Leeds United,T. Muharemovic,DC,Leeds United Predicted Lineup,True,Leeds,334.0,Muharemović,0.96
+RotoWire,Leeds United,Nico Elvedi,DC,Leeds United Predicted Lineup,True,Leeds,598.0,Elvedi,1.0
+RotoWire,Leeds United,G. Gudmundsson,ML,Leeds United Predicted Lineup,True,Leeds,331.0,Gudmundsson,0.96
+RotoWire,Leeds United,Ao Tanaka,MC,Leeds United Predicted Lineup,True,Leeds,345.0,Tanaka,0.96
+RotoWire,Leeds United,Ethan Ampadu,MC,Leeds United Predicted Lineup,True,Leeds,338.0,Ampadu,1.0
+RotoWire,Leeds United,Jayden Bogle,MR,Leeds United Predicted Lineup,True,Leeds,330.0,Bogle,1.0
+RotoWire,Leeds United,Harry Wilson,AMC,Leeds United Predicted Lineup,True,Leeds,260.0,Wilson,1.0
+RotoWire,Leeds United,S. Longstaff,AMC,Leeds United Predicted Lineup,True,Leeds,339.0,Longstaff,0.96
+RotoWire,Leeds United,D. Calvert-Lewin,FW,Leeds United Predicted Lineup,True,Leeds,346.0,Calvert-Lewin,0.96
+RotoWire,Fulham,Bernd Leno,GK,Fulham Predicted Lineup,True,Fulham,250.0,Leno,1.0
+RotoWire,Fulham,A. Robinson,DL,Fulham Predicted Lineup,True,Fulham,254.0,Robinson,0.96
+RotoWire,Fulham,C. Bassey,DC,Fulham Predicted Lineup,True,Fulham,257.0,Bassey,0.96
+RotoWire,Fulham,D. Affengruber,DC,Fulham Predicted Lineup,True,Fulham,650.0,Affengruber,0.96
+RotoWire,Fulham,Kenny Tete,DR,Fulham Predicted Lineup,True,Fulham,256.0,Tete,1.0
+RotoWire,Fulham,Shea Charles,DMC,Fulham Predicted Lineup,True,Fulham,580.0,Charles,1.0
+RotoWire,Fulham,Sander Berge,DMC,Fulham Predicted Lineup,True,Fulham,265.0,Berge,1.0
+RotoWire,Fulham,Kevin,AML,Fulham Predicted Lineup,True,Fulham,263.0,Kevin,1.0
+RotoWire,Fulham,Gonzalo Garcia,AMC,Fulham Predicted Lineup,True,Fulham,569.0,Gonzalo,1.0
+RotoWire,Fulham,Alex Iwobi,AMR,Fulham Predicted Lineup,True,Fulham,261.0,Iwobi,1.0
+RotoWire,Fulham,Rodrigo Muniz,FW,Fulham Predicted Lineup,True,Fulham,271.0,Muniz,0.96
+RotoWire,AFC Bournemouth,D. Petrovic,GK,AFC Bournemouth Predicted Lineup,True,Bournemouth,57.0,Petrović,0.96
+RotoWire,AFC Bournemouth,A. Truffert,DL,AFC Bournemouth Predicted Lineup,True,Bournemouth,61.0,Truffert,0.96
+RotoWire,AFC Bournemouth,Antonio Silva,DC,AFC Bournemouth Predicted Lineup,True,Bournemouth,566.0,Silva,0.96
+RotoWire,AFC Bournemouth,James Hill,DC,AFC Bournemouth Predicted Lineup,True,Bournemouth,60.0,Hill,1.0
+RotoWire,AFC Bournemouth,Adam Smith,DR,AFC Bournemouth Predicted Lineup,True,Bournemouth,64.0,Smith,1.0
+RotoWire,AFC Bournemouth,Tyler Adams,DMC,AFC Bournemouth Predicted Lineup,True,Bournemouth,73.0,Adams,1.0
+RotoWire,AFC Bournemouth,Alex Scott,DMC,AFC Bournemouth Predicted Lineup,True,Bournemouth,69.0,Scott,1.0
+RotoWire,AFC Bournemouth,M. Tavernier,AML,AFC Bournemouth Predicted Lineup,True,Bournemouth,68.0,Tavernier,0.96
+RotoWire,AFC Bournemouth,J. Kluivert,AMC,AFC Bournemouth Predicted Lineup,True,Bournemouth,70.0,Kluivert,0.96
+RotoWire,AFC Bournemouth,Rayan,AMR,AFC Bournemouth Predicted Lineup,True,Bournemouth,67.0,Rayan,1.0
+RotoWire,AFC Bournemouth,Evanilson,FW,AFC Bournemouth Predicted Lineup,True,Bournemouth,79.0,Evanilson,1.0
+RotoWire,Coventry City,C. Rushworth,GK,Coventry City Predicted Lineup,True,Coventry City,110.0,Rushworth,0.96
+RotoWire,Coventry City,S. Mfuni,DL,Coventry City Predicted Lineup,True,Coventry City,656.0,Mfuni,0.96
+RotoWire,Coventry City,E. Pinnock,DC,Coventry City Predicted Lineup,True,Coventry City,91.0,Pinnock,0.96
+RotoWire,Coventry City,Bobby Thomas,DC,Coventry City Predicted Lineup,True,Coventry City,173.0,Thomas,1.0
+RotoWire,Coventry City,M. van Ewijk,DR,Coventry City Predicted Lineup,True,Coventry City,175.0,van Ewijk,0.96
+RotoWire,Coventry City,Victor Torp,DMC,Coventry City Predicted Lineup,True,Coventry City,188.0,Torp,1.0
+RotoWire,Coventry City,C. Yirenkyi,DMC,Coventry City Predicted Lineup,True,Coventry City,575.0,Yirenkyi,0.96
+RotoWire,Coventry City,Yann Gboho,AML,Coventry City Predicted Lineup,True,Coventry City,655.0,Gboho,1.0
+RotoWire,Coventry City,Jack Rudoni,AMC,Coventry City Predicted Lineup,True,Coventry City,183.0,Rudoni,1.0
+RotoWire,Coventry City,T. Sakamoto,AMR,Coventry City Predicted Lineup,True,Coventry City,185.0,Sakamoto,0.96
+RotoWire,Coventry City,B. Thomas-Asante,FW,Coventry City Predicted Lineup,True,Coventry City,173.0,Thomas,0.96
+RotoWire,Liverpool,Alisson,GK,Liverpool Predicted Lineup,True,Liverpool,350.0,A.Becker,0.96
+RotoWire,Liverpool,Milos Kerkez,DL,Liverpool Predicted Lineup,True,Liverpool,358.0,Kerkez,1.0
+RotoWire,Liverpool,V. van Dijk,DC,Liverpool Predicted Lineup,True,Liverpool,356.0,Virgil,0.8
+RotoWire,Liverpool,J. Jacquet,DC,Liverpool Predicted Lineup,True,Liverpool,362.0,Jacquet,0.96
+RotoWire,Liverpool,R. Araujo,DR,Liverpool Predicted Lineup,True,Liverpool,579.0,Araujo,0.96
+RotoWire,Liverpool,A. Mac Allister,DMC,Liverpool Predicted Lineup,True,Liverpool,372.0,Mac Allister,0.96
+RotoWire,Liverpool,D. Szoboszlai,DMC,Liverpool Predicted Lineup,True,Liverpool,368.0,Szoboszlai,0.96
+RotoWire,Liverpool,Cody Gakpo,AML,Liverpool Predicted Lineup,True,Liverpool,367.0,Gakpo,1.0
+RotoWire,Liverpool,F. Wirtz,AMC,Liverpool Predicted Lineup,True,Liverpool,366.0,Wirtz,0.96
+RotoWire,Liverpool,B. Barcola,AMR,Liverpool Predicted Lineup,True,Liverpool,627.0,Barcola,0.96
+RotoWire,Liverpool,A. Isak,FW,Liverpool Predicted Lineup,True,Liverpool,379.0,Isak,0.96
+RotoWire,Tottenham Hotspur,A. Kinsky,GK,Tottenham Hotspur Predicted Lineup,True,Spurs,496.0,Kinsky,0.96
+RotoWire,Tottenham Hotspur,A. Robertson,DL,Tottenham Hotspur Predicted Lineup,True,Spurs,502.0,Robertson,0.96
+RotoWire,Tottenham Hotspur,M. van de Ven,DC,Tottenham Hotspur Predicted Lineup,True,Spurs,503.0,Van de Ven,0.96
+RotoWire,Tottenham Hotspur,J. van Hecke,DC,Tottenham Hotspur Predicted Lineup,True,Spurs,112.0,Van Hecke,0.96
+RotoWire,Tottenham Hotspur,Pedro Porro,DR,Tottenham Hotspur Predicted Lineup,True,Spurs,499.0,Pedro Porro,1.0
+RotoWire,Tottenham Hotspur,R. Bentancur,DMC,Tottenham Hotspur Predicted Lineup,True,Spurs,516.0,Bentancur,0.96
+RotoWire,Tottenham Hotspur,S. Tonali,DMC,Tottenham Hotspur Predicted Lineup,True,Spurs,455.0,Tonali,0.96
+RotoWire,Tottenham Hotspur,O. Marmoush,AML,Tottenham Hotspur Predicted Lineup,True,Spurs,401.0,Marmoush,0.96
+RotoWire,Tottenham Hotspur,L. Bergvall,AMC,Tottenham Hotspur Predicted Lineup,True,Spurs,520.0,Bergvall,0.96
+RotoWire,Tottenham Hotspur,M. Kudus,AMR,Tottenham Hotspur Predicted Lineup,True,Spurs,512.0,Kudus,0.96
+RotoWire,Tottenham Hotspur,D. Solanke,FW,Tottenham Hotspur Predicted Lineup,True,Spurs,526.0,Solanke,0.96
+RotoWire,Sunderland,Robin Roefs,GK,Sunderland Predicted Lineup,True,Sunderland,529.0,Roefs,1.0
+RotoWire,Sunderland,Reinildo,DL,Sunderland Predicted Lineup,True,Sunderland,536.0,Reinildo,1.0
+RotoWire,Sunderland,Luke O'Nien,DC,Sunderland Predicted Lineup,True,Sunderland,539.0,O'Nien,1.0
+RotoWire,Sunderland,N. Mukiele,DC,Sunderland Predicted Lineup,True,Sunderland,533.0,Mukiele,0.96
+RotoWire,Sunderland,T. Meunier,DR,Sunderland Predicted Lineup,True,Sunderland,541.0,Meunier,0.96
+RotoWire,Sunderland,Jules Ahoka,DMC,Sunderland Predicted Lineup,True,Sunderland,613.0,Ahoka,1.0
+RotoWire,Sunderland,Noah Sadiki,DMC,Sunderland Predicted Lineup,True,Sunderland,545.0,Sadiki,1.0
+RotoWire,Sunderland,Nilson Angulo,AML,Sunderland Predicted Lineup,True,Sunderland,551.0,N.Angulo,1.0
+RotoWire,Sunderland,Chris Rigg,AMC,Sunderland Predicted Lineup,True,Sunderland,548.0,Rigg,1.0
+RotoWire,Sunderland,Trai Hume,AMR,Sunderland Predicted Lineup,True,Sunderland,534.0,Hume,1.0
+RotoWire,Sunderland,B. Brobbey,FW,Sunderland Predicted Lineup,True,Sunderland,552.0,Brobbey,0.96
+RotoWire,Crystal Palace,D. Henderson,GK,Crystal Palace Predicted Lineup,True,Crystal Palace,198.0,Henderson,0.96
+RotoWire,Crystal Palace,Axel Disasi,DC,Crystal Palace Predicted Lineup,True,Crystal Palace,153.0,Disasi,1.0
+RotoWire,Crystal Palace,C. Richards,DC,Crystal Palace Predicted Lineup,True,Crystal Palace,202.0,Richards,0.96
+RotoWire,Crystal Palace,J. Canvot,DC,Crystal Palace Predicted Lineup,True,Crystal Palace,203.0,Canvot,0.96
+RotoWire,Crystal Palace,Ben Chilwell,ML,Crystal Palace Predicted Lineup,True,Crystal Palace,643.0,Chilwell,1.0
+RotoWire,Crystal Palace,D. Kamada,MC,Crystal Palace Predicted Lineup,True,Crystal Palace,214.0,Kamada,0.96
+RotoWire,Crystal Palace,Adam Wharton,MC,Crystal Palace Predicted Lineup,True,Crystal Palace,210.0,Wharton,1.0
+RotoWire,Crystal Palace,O. Mingueza,MR,Crystal Palace Predicted Lineup,True,Crystal Palace,207.0,Mingueza,0.96
+RotoWire,Crystal Palace,Yeremy Pino,AMC,Crystal Palace Predicted Lineup,True,Crystal Palace,211.0,Yeremy,0.96
+RotoWire,Crystal Palace,Dario Osorio,AMC,Crystal Palace Predicted Lineup,True,Crystal Palace,647.0,Osorio,1.0
+RotoWire,Crystal Palace,J. Mateta,FW,Crystal Palace Predicted Lineup,True,Crystal Palace,223.0,Mateta,0.96
+RotoWire,Nottingham Forest,Matz Sels,GK,Nottingham Forest Predicted Lineup,True,Nott'm Forest,467.0,Sels,1.0
+RotoWire,Nottingham Forest,N. Milenkovic,DC,Nottingham Forest Predicted Lineup,True,Nott'm Forest,471.0,Milenković,0.96
+RotoWire,Nottingham Forest,Jair Cunha,DC,Nottingham Forest Predicted Lineup,True,Nott'm Forest,474.0,Jair Cunha,1.0
+RotoWire,Nottingham Forest,O. Diomande,DC,Nottingham Forest Predicted Lineup,True,Nott'm Forest,581.0,Diomande,0.96
+RotoWire,Nottingham Forest,N. Williams,ML,Nottingham Forest Predicted Lineup,True,Nott'm Forest,469.0,N.Williams,1.0
+RotoWire,Nottingham Forest,X. Schlager,MC,Nottingham Forest Predicted Lineup,True,Nott'm Forest,558.0,Schlager,0.96
+RotoWire,Nottingham Forest,Ryan Yates,MC,Nottingham Forest Predicted Lineup,True,Nott'm Forest,489.0,Yates,1.0
+RotoWire,Nottingham Forest,Daniel Munoz,MR,Nottingham Forest Predicted Lineup,True,Nott'm Forest,201.0,Muñoz,0.96
+RotoWire,Nottingham Forest,Dan Ndoye,AMC,Nottingham Forest Predicted Lineup,True,Nott'm Forest,483.0,Ndoye,1.0
+RotoWire,Nottingham Forest,M. Gibbs-White,AMC,Nottingham Forest Predicted Lineup,True,Nott'm Forest,480.0,Gibbs-White,0.96
+RotoWire,Nottingham Forest,Liam Delap,FW,Nottingham Forest Predicted Lineup,True,Nott'm Forest,167.0,Delap,1.0
+RotoWire,Everton,J. Pickford,GK,Everton Predicted Lineup,True,Everton,226.0,Pickford,0.96
+RotoWire,Everton,V. Mykolenko,DL,Everton Predicted Lineup,True,Everton,233.0,Mykolenko,0.96
+RotoWire,Everton,J. Tarkowski,DC,Everton Predicted Lineup,True,Everton,229.0,Tarkowski,0.96
+RotoWire,Everton,J. Branthwaite,DC,Everton Predicted Lineup,True,Everton,230.0,Branthwaite,0.96
+RotoWire,Everton,Jake O'Brien,DR,Everton Predicted Lineup,True,Everton,232.0,O'Brien,1.0
+RotoWire,Everton,H. Hackney,DMC,Everton Predicted Lineup,True,Everton,247.0,Hackney,0.96
+RotoWire,Everton,James Garner,DMC,Everton Predicted Lineup,True,Everton,239.0,Garner,1.0
+RotoWire,Everton,J. Grealish,AML,Everton Predicted Lineup,True,Everton,238.0,Grealish,0.96
+RotoWire,Everton,K. Dewsbury-Hall,AMC,Everton Predicted Lineup,True,Everton,236.0,Dewsbury-Hall,0.96
+RotoWire,Everton,Merlin Rohl,AMR,Everton Predicted Lineup,True,Everton,246.0,Röhl,1.0
+RotoWire,Everton,T. Barry,FW,Everton Predicted Lineup,True,Everton,249.0,Barry,0.96
+RotoWire,Brighton & Hove Albion,B. Verbruggen,GK,Brighton & Hove Albion Predicted Lineup,True,Brighton,109.0,Verbruggen,0.96
+RotoWire,Brighton & Hove Albion,O. Boscagli,DL,Brighton & Hove Albion Predicted Lineup,True,Brighton,114.0,Boscagli,0.96
+RotoWire,Brighton & Hove Albion,L. Vuskovic,DC,Brighton & Hove Albion Predicted Lineup,True,Brighton,504.0,Vuskovic,0.96
+RotoWire,Brighton & Hove Albion,P. Struijk,DC,Brighton & Hove Albion Predicted Lineup,True,Brighton,328.0,Struijk,0.96
+RotoWire,Brighton & Hove Albion,F. Kadioglu,DR,Brighton & Hove Albion Predicted Lineup,True,Brighton,113.0,F.Kadıoğlu,0.9
+RotoWire,Brighton & Hove Albion,Pascal Gross,DMC,Brighton & Hove Albion Predicted Lineup,True,Brighton,124.0,Groß,0.96
+RotoWire,Brighton & Hove Albion,Chema,DMC,Brighton & Hove Albion Predicted Lineup,True,Brighton,,,0.46153846153846156
+RotoWire,Brighton & Hove Albion,M. De Cuyper,AML,Brighton & Hove Albion Predicted Lineup,True,Brighton,115.0,De Cuyper,0.96
+RotoWire,Brighton & Hove Albion,J. Hinshelwood,AMC,Brighton & Hove Albion Predicted Lineup,True,Brighton,123.0,Hinshelwood,0.96
+RotoWire,Brighton & Hove Albion,Diego Gomez,AMR,Brighton & Hove Albion Predicted Lineup,True,Brighton,127.0,Gomez,0.96
+RotoWire,Brighton & Hove Albion,C. Kostoulas,FW,Brighton & Hove Albion Predicted Lineup,True,Brighton,138.0,Kostoulas,0.96
+RotoWire,Ipswich Town,C. Walton,GK,Ipswich Town Predicted Lineup,True,Ipswich Town,300.0,Walton,0.96
+RotoWire,Ipswich Town,Issa Diop,DC,Ipswich Town Predicted Lineup,True,Ipswich Town,259.0,Diop,1.0
+RotoWire,Ipswich Town,Dara O'Shea,DC,Ipswich Town Predicted Lineup,True,Ipswich Town,304.0,O'Shea,1.0
+RotoWire,Ipswich Town,J. Greaves,DC,Ipswich Town Predicted Lineup,True,Ipswich Town,306.0,Greaves,0.96
+RotoWire,Ipswich Town,Leif Davis,ML,Ipswich Town Predicted Lineup,True,Ipswich Town,305.0,Davis,1.0
+RotoWire,Ipswich Town,Sasa Lukic,MC,Ipswich Town Predicted Lineup,True,Ipswich Town,267.0,Lukić,1.0
+RotoWire,Ipswich Town,Florentino Luis,MC,Ipswich Town Predicted Lineup,True,Ipswich Town,571.0,Florentino,0.96
+RotoWire,Ipswich Town,A. Ouattara,MR,Ipswich Town Predicted Lineup,True,Ipswich Town,592.0,Ouattara,0.96
+RotoWire,Ipswich Town,Julio Enciso,AMC,Ipswich Town Predicted Lineup,True,Ipswich Town,591.0,Enciso,1.0
+RotoWire,Ipswich Town,Abdul Fatawu,AMC,Ipswich Town Predicted Lineup,True,Ipswich Town,315.0,Fatawu,1.0
+RotoWire,Ipswich Town,Z. Flemming,FW,Ipswich Town Predicted Lineup,True,Ipswich Town,640.0,Flemming,0.96
+RotoWire,Arsenal,David Raya,GK,Arsenal Predicted Lineup,True,Arsenal,1.0,Raya,0.96
+RotoWire,Arsenal,R. Calafiori,DL,Arsenal Predicted Lineup,True,Arsenal,8.0,Calafiori,0.96
+RotoWire,Arsenal,W. Saliba,DC,Arsenal Predicted Lineup,True,Arsenal,6.0,Saliba,0.96
+RotoWire,Arsenal,Gabriel,DC,Arsenal Predicted Lineup,True,Arsenal,4.0,Gabriel,1.0
+RotoWire,Arsenal,J. Timber,DR,Arsenal Predicted Lineup,True,Arsenal,5.0,J.Timber,1.0
+RotoWire,Arsenal,Declan Rice,DMC,Arsenal Predicted Lineup,True,Arsenal,13.0,Rice,1.0
+RotoWire,Arsenal,Bruno Guimaraes,DMC,Arsenal Predicted Lineup,True,Arsenal,452.0,Bruno G.,0.96
+RotoWire,Arsenal,C. Tzolis,AML,Arsenal Predicted Lineup,True,Arsenal,557.0,Tzolis,0.96
+RotoWire,Arsenal,M. Odegaard,AMC,Arsenal Predicted Lineup,True,Arsenal,15.0,Ødegaard,0.96
+RotoWire,Arsenal,Noni Madueke,AMR,Arsenal Predicted Lineup,True,Arsenal,16.0,Madueke,1.0
+RotoWire,Arsenal,Kai Havertz,FW,Arsenal Predicted Lineup,True,Arsenal,26.0,Havertz,1.0
+RotoWire,Manchester United,S. Lammens,GK,Manchester United Predicted Lineup,True,Man Utd,412.0,Lammens,0.96
+RotoWire,Manchester United,Luke Shaw,DL,Manchester United Predicted Lineup,True,Man Utd,423.0,Shaw,1.0
+RotoWire,Manchester United,H. Maguire,DC,Manchester United Predicted Lineup,True,Man Utd,418.0,Maguire,0.96
+RotoWire,Manchester United,M. De Ligt,DC,Manchester United Predicted Lineup,True,Man Utd,416.0,De Ligt,0.96
+RotoWire,Manchester United,Diogo Dalot,DR,Manchester United Predicted Lineup,True,Man Utd,417.0,Dalot,0.96
+RotoWire,Manchester United,K. Mainoo,DMC,Manchester United Predicted Lineup,True,Man Utd,432.0,Mainoo,0.96
+RotoWire,Manchester United,Y. Tielemans,DMC,Manchester United Predicted Lineup,True,Man Utd,43.0,Tielemans,0.96
+RotoWire,Manchester United,M. Rashford,AML,Manchester United Predicted Lineup,True,Man Utd,429.0,Rashford,0.96
+RotoWire,Manchester United,Bruno Fernandes,AMC,Manchester United Predicted Lineup,True,Man Utd,426.0,B.Fernandes,0.8461538461538461
+RotoWire,Manchester United,Bryan Mbeumo,AMR,Manchester United Predicted Lineup,True,Man Utd,427.0,Mbeumo,1.0
+RotoWire,Manchester United,Matheus Cunha,FW,Manchester United Predicted Lineup,True,Man Utd,428.0,Cunha,0.96
+RotoWire,Chelsea,E. Martinez,GK,Chelsea Predicted Lineup,True,Chelsea,28.0,Martinez,0.96
+RotoWire,Chelsea,Levi Colwill,DC,Chelsea Predicted Lineup,True,Chelsea,149.0,Colwill,0.96
+RotoWire,Chelsea,M. Lacroix,DC,Chelsea Predicted Lineup,True,Chelsea,200.0,Lacroix,0.96
+RotoWire,Chelsea,J. Acheampong,DC,Chelsea Predicted Lineup,True,Chelsea,151.0,Acheampong,0.96
+RotoWire,Chelsea,Pep Chavarria,ML,Chelsea Predicted Lineup,True,Chelsea,583.0,Chavarria,1.0
+RotoWire,Chelsea,M. Caicedo,MC,Chelsea Predicted Lineup,True,Chelsea,159.0,Caicedo,0.96
+RotoWire,Chelsea,Romeo Lavia,MC,Chelsea Predicted Lineup,True,Chelsea,161.0,Lavia,1.0
+RotoWire,Chelsea,M. Palestra,MR,Chelsea Predicted Lineup,True,Chelsea,152.0,Palestra,0.96
+RotoWire,Chelsea,M. Rogers,AMC,Chelsea Predicted Lineup,True,Chelsea,40.0,Rogers,0.96
+RotoWire,Chelsea,Cole Palmer,AMC,Chelsea Predicted Lineup,True,Chelsea,154.0,Palmer,1.0
+RotoWire,Chelsea,Pedro Neto,FW,Chelsea Predicted Lineup,True,Chelsea,156.0,Neto,0.96
+RotoWire,Aston Villa,Zion Suzuki,GK,Aston Villa Predicted Lineup,True,Aston Villa,597.0,Suzuki,1.0
+RotoWire,Aston Villa,Ian Maatsen,DL,Aston Villa Predicted Lineup,True,Aston Villa,36.0,Maatsen,1.0
+RotoWire,Aston Villa,T. Harwood-Bellis,DC,Aston Villa Predicted Lineup,True,Aston Villa,630.0,Harwood-Bellis,0.96
+RotoWire,Aston Villa,Pau Torres,DC,Aston Villa Predicted Lineup,True,Aston Villa,34.0,Pau,1.0
+RotoWire,Aston Villa,Matty Cash,DR,Aston Villa Predicted Lineup,True,Aston Villa,32.0,Cash,1.0
+RotoWire,Aston Villa,B. Kamara,DMC,Aston Villa Predicted Lineup,True,Aston Villa,47.0,Kamara,0.96
+RotoWire,Aston Villa,Joao Gomes,DMC,Aston Villa Predicted Lineup,True,Aston Villa,54.0,Gomes,1.0
+RotoWire,Aston Villa,J. Manzambi,AML,Aston Villa Predicted Lineup,True,Aston Villa,53.0,Manzambi,0.96
+RotoWire,Aston Villa,John McGinn,AMC,Aston Villa Predicted Lineup,True,Aston Villa,45.0,McGinn,1.0
+RotoWire,Aston Villa,I. Mbaye,AMR,Aston Villa Predicted Lineup,True,Aston Villa,631.0,Mbaye,0.96
+RotoWire,Aston Villa,N. Jackson,FW,Aston Villa Predicted Lineup,True,Aston Villa,166.0,N.Jackson,1.0

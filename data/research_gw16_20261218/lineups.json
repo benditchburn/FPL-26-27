@@ -1,0 +1,15 @@
+{
+  "ffscout": {
+    "parsed_rows": 220,
+    "matched_rows": 219
+  },
+  "rotowire": {
+    "parsed_rows": 220,
+    "matched_rows": 219
+  },
+  "nma": {
+    "parsed_rows": 220,
+    "matched_rows": 220,
+    "rejected": "Page title says FPL Gameweek 11, not planning GW16"
+  }
+}

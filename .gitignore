@@ -12,3 +12,6 @@ data/raw/
 
 # Ephemeral current bookmaker inputs
 data/market_overrides.csv
+
+# Local research runs
+runs/

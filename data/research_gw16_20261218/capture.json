@@ -1,0 +1,9 @@
+{
+  "bootstrap_captured_utc": "2026-12-17T23:50:47.820660+00:00",
+  "lineup_capture_completed_utc": "2026-12-17T23:53:47.080438+00:00",
+  "state": {
+    "planning_gw": 16,
+    "last_finished_gw": 15
+  },
+  "source": "FPL official bootstrap-static, fixtures and event/{gw}/live endpoints; three parsed lineup sources"
+}

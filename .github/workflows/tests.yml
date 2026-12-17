@@ -18,7 +18,7 @@ jobs:
       - name: Install test dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install numpy pandas scipy requests pytest
+          pip install numpy pandas scipy requests pytest beautifulsoup4 lxml
 
       - name: Run tests
         run: python -m pytest -q
