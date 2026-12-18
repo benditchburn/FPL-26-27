@@ -26,7 +26,7 @@ BASELINE_COMMIT = '10318f27c8fbc2eacdb6c142792f0c33a478c505'
 
 
 def project(model, players, hist_base, team_base, external_history, events, fixtures,
-            market_odds, start_gw, horizon, lineup_matches, calibrator):
+            market_odds, start_gw, horizon, lineup_matches, calibrator, minutes_variants=None):
     """Return player/fixture forecasts; prohibit target/future events as evidence."""
     if any(gw >= start_gw for gw, _ in events):
         raise ValueError('Target or future GW supplied as training evidence')
@@ -61,22 +61,26 @@ def project(model, players, hist_base, team_base, external_history, events, fixt
                     reference_team_xg=1.5, min_evidence_scale=.35, max_evidence_scale=2., recency_decay=.90)
     fx, fit = project_team_fixtures(fixtures, team_hist, market_odds, start_gw=start_gw,
                                      max_gw=max_gw, ridge_lambda=2.)
-    attack = build_attack_horizon(minutes=mh, attack_priors=updated, workbook_players=model['Players'],
-                            fixture_horizon=fx, external_priors=ext, start_gw=start_gw,max_gw=max_gw)
-    base = build_xpts(attack, mh[['Player ID','GW','Appearance Prob','P60','Expected Appearance Pts']])
-    ds, bs = [], []
-    for gw in range(start_gw,max_gw+1):
-        gs = mh[mh.GW.eq(gw)].merge(attack.loc[attack.GW.eq(gw),['Player ID','Opp xG']].drop_duplicates('Player ID'),
-                                   on='Player ID',how='left',validate='one_to_one')
-        ds.append(build_defensive_xpts(gs,dp,defcon_calibrator=calibrator).assign(GW=gw))
-        bs.append(build_bonus_xpts(gs,bp).assign(GW=gw))
-    d = pd.concat(ds,ignore_index=True)
-    b = pd.concat(bs,ignore_index=True)
-    result = base.merge(d[['Player ID','GW','xPts DefCon','xPts Saves']],on=['Player ID','GW'],how='left',validate='one_to_one')
-    result = result.merge(b[['Player ID','GW','xPts Bonus']],on=['Player ID','GW'],how='left',validate='one_to_one')
-    extra = ['xPts DefCon','xPts Saves','xPts Bonus']
-    result[extra] = result[extra].fillna(0.)
-    result['xPts Model'] = result['Base xPts'] + result[extra].sum(axis=1)
-    if not np.isfinite(result['xPts Model']).all():
-        raise ValueError('Non-finite projected points')
-    return result, fx, fit, consensus
+    def finish(mh):
+        attack = build_attack_horizon(minutes=mh, attack_priors=updated, workbook_players=model['Players'],
+                                fixture_horizon=fx, external_priors=ext, start_gw=start_gw,max_gw=max_gw)
+        base = build_xpts(attack, mh[['Player ID','GW','Appearance Prob','P60','Expected Appearance Pts']])
+        ds, bs = [], []
+        for gw in range(start_gw,max_gw+1):
+            gs = mh[mh.GW.eq(gw)].merge(attack.loc[attack.GW.eq(gw),['Player ID','Opp xG']].drop_duplicates('Player ID'),
+                                       on='Player ID',how='left',validate='one_to_one')
+            ds.append(build_defensive_xpts(gs,dp,defcon_calibrator=calibrator).assign(GW=gw))
+            bs.append(build_bonus_xpts(gs,bp).assign(GW=gw))
+        d = pd.concat(ds,ignore_index=True)
+        b = pd.concat(bs,ignore_index=True)
+        result = base.merge(d[['Player ID','GW','xPts DefCon','xPts Saves']],on=['Player ID','GW'],how='left',validate='one_to_one')
+        result = result.merge(b[['Player ID','GW','xPts Bonus']],on=['Player ID','GW'],how='left',validate='one_to_one')
+        extra = ['xPts DefCon','xPts Saves','xPts Bonus']
+        result[extra] = result[extra].fillna(0.)
+        result['xPts Model'] = result['Base xPts'] + result[extra].sum(axis=1)
+        if not np.isfinite(result['xPts Model']).all():
+            raise ValueError('Non-finite projected points')
+        return result, fx, fit, consensus
+    if minutes_variants is not None:
+        return {name: finish(frame) for name, frame in minutes_variants(consensus, mh).items()}
+    return finish(mh)
