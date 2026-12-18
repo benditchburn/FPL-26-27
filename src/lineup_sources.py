@@ -52,7 +52,8 @@ def discover_nma_lineup_url(gameweek: int | None = None) -> str:
             if any(re.search(p, low) for p in patterns):
                 score += 10
 
-        candidates.append((score, urljoin(NMA_INDEX, a["href"])))
+        if gameweek is None or score > 1:
+            candidates.append((score, urljoin(NMA_INDEX, a["href"])))
 
     if not candidates:
         raise RuntimeError(
@@ -105,6 +106,15 @@ def fetch_lineup_sources(
             print(f"SKIP {name}: {exc}")
             continue
 
+        if name == "nma" and gameweek is not None:
+            soup = BeautifulSoup(response.text, "lxml")
+            title = soup.title.get_text(" ", strip=True) if soup.title else ""
+            if not re.search(rf"(?:gameweek|gw)\s*{int(gameweek)}\b", title, re.I):
+                msg = f"NMA article title does not identify GW{gameweek}: {title}"
+                if strict:
+                    raise ValueError(msg)
+                print(f"SKIP nma: {msg}")
+                continue
         path = out_dir / f"{name}.html"
         path.write_text(response.text, encoding="utf-8")
         saved[name] = path

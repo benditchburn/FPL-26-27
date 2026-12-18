@@ -134,3 +134,43 @@ Generated virtual environments, Python caches, notebook checkpoints, macOS
 metadata, Excel lock files, raw lineup scrapes and local cache refreshes are
 ignored by Git. Historical snapshots already committed can still be recovered
 from Git history.
+
+## Sprint 1 research workflow (deterministic baseline)
+
+The September projection formulas remain unchanged. `src/research.py` exposes
+an input-driven projection runner independent of the transfer notebook. The
+runner does not recommend transfers or silently reuse the old squad. It uses
+current official fixtures and attributes realised team xG to played-for clubs
+from the FPL fixture stats, rather than assigning a transferred player's old
+match to their current club. Missing NMA gameweek articles are excluded.
+
+Install dependencies (`pip install -r requirements.txt`, plus `pytest` for tests).
+Use a new output/input directory per run:
+
+```bash
+python -m pytest -q
+python -m src.research_run --inputs data/research_gw16_20261218 --output runs/reproduce_gw16
+python -m src.research_run --refresh --inputs runs/new_inputs --output runs/new_results
+```
+
+The dated captured inputs contain official FPL JSON (gzip-compressed), matched
+lineup rows, capture metadata and rejected GW11 NMA rows for auditing. The
+manifest contains input/code SHA-256 hashes and package versions. The current
+four-GW projection and replay scores are separate outputs. The latest forecast
+is eligible for evaluation only when its timestamp is before the verified FPL
+deadline. A historical rerun does not manufacture a new pre-deadline snapshot.
+
+Replay uses a fixed preseason player universe/club assignment/prices with
+neutral availability and no retrospective predicted-XI or bookmaker updates.
+It updates evidence only through the prior completed gameweek. Realised fixture
+stats identify the played-for clubs in previous matches; target-week fixtures
+come from the preseason schedule. Current-season scores are not used to tune
+parameters. New signings, in-season roster changes, injuries and historical
+market estimates are not fully reconstructed. The replay is a controlled
+reconstruction, not proof of live forecast accuracy. Single-fixture weeks only
+are supported by the underlying model; do not use it for blank/double GWs
+without additional work.
+
+See `research/sprint1/REPORT.md` for the evaluated baseline, known limitations,
+and proposed next experiment. Results are versioned separately from the live
+notebook. Local scratch runs belong under `runs/`.

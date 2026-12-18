@@ -1,0 +1,221 @@
+Source,Team,Player Raw,Predicted Starter,Matched Team,Player ID,Matched Player,Match Score
+FFScout,Arsenal,Raya Martin,True,Arsenal,1.0,Raya,0.96
+FFScout,Arsenal,White,True,Arsenal,10.0,White,1.0
+FFScout,Arsenal,Saliba,True,Arsenal,6.0,Saliba,1.0
+FFScout,Arsenal,Gabriel Magalhães,True,Arsenal,4.0,Gabriel,0.96
+FFScout,Arsenal,Calafiori,True,Arsenal,8.0,Calafiori,1.0
+FFScout,Arsenal,Rice,True,Arsenal,13.0,Rice,1.0
+FFScout,Arsenal,Bruno Guimarães,True,Arsenal,452.0,Bruno G.,0.96
+FFScout,Arsenal,Madueke,True,Arsenal,16.0,Madueke,1.0
+FFScout,Arsenal,Odegaard,True,Arsenal,15.0,Ødegaard,0.96
+FFScout,Arsenal,Tzolis,True,Arsenal,557.0,Tzolis,1.0
+FFScout,Arsenal,Havertz,True,Arsenal,26.0,Havertz,1.0
+FFScout,Aston Villa,Suzuki,True,Aston Villa,597.0,Suzuki,1.0
+FFScout,Aston Villa,Cash,True,Aston Villa,32.0,Cash,1.0
+FFScout,Aston Villa,Harwood-Bellis,True,Aston Villa,630.0,Harwood-Bellis,1.0
+FFScout,Aston Villa,Mings,True,Aston Villa,33.0,Mings,1.0
+FFScout,Aston Villa,Maatsen,True,Aston Villa,36.0,Maatsen,1.0
+FFScout,Aston Villa,Kamara,True,Aston Villa,47.0,Kamara,1.0
+FFScout,Aston Villa,João Gomes,True,Aston Villa,54.0,Gomes,1.0
+FFScout,Aston Villa,Mbaye,True,Aston Villa,631.0,Mbaye,1.0
+FFScout,Aston Villa,McGinn,True,Aston Villa,45.0,McGinn,1.0
+FFScout,Aston Villa,Manzambi,True,Aston Villa,53.0,Manzambi,1.0
+FFScout,Aston Villa,Jackson,True,Aston Villa,166.0,N.Jackson,0.96
+FFScout,Bournemouth,Petrovic,True,Bournemouth,57.0,Petrović,1.0
+FFScout,Bournemouth,Smith,True,Bournemouth,64.0,Smith,1.0
+FFScout,Bournemouth,Hill,True,Bournemouth,60.0,Hill,1.0
+FFScout,Bournemouth,António Silva,True,Bournemouth,566.0,Silva,0.96
+FFScout,Bournemouth,Truffert,True,Bournemouth,61.0,Truffert,1.0
+FFScout,Bournemouth,Adams,True,Bournemouth,73.0,Adams,1.0
+FFScout,Bournemouth,Scott,True,Bournemouth,69.0,Scott,1.0
+FFScout,Bournemouth,Rayan,True,Bournemouth,67.0,Rayan,1.0
+FFScout,Bournemouth,Kluivert,True,Bournemouth,70.0,Kluivert,1.0
+FFScout,Bournemouth,Tavernier,True,Bournemouth,68.0,Tavernier,1.0
+FFScout,Bournemouth,Evanilson,True,Bournemouth,79.0,Evanilson,1.0
+FFScout,Brentford,Kelleher,True,Brentford,82.0,Kelleher,1.0
+FFScout,Brentford,Kayode,True,Brentford,88.0,Kayode,1.0
+FFScout,Brentford,van den Berg,True,Brentford,85.0,Van den Berg,1.0
+FFScout,Brentford,Ajer,True,Brentford,87.0,Ajer,1.0
+FFScout,Brentford,Lewis-Potter,True,Brentford,86.0,Lewis-Potter,1.0
+FFScout,Brentford,Sangaré,True,Brentford,565.0,M.Sangaré,0.96
+FFScout,Brentford,Janelt,True,Brentford,98.0,Janelt,1.0
+FFScout,Brentford,Anthony,True,Brentford,105.0,Anthony,1.0
+FFScout,Brentford,Damsgaard,True,Brentford,96.0,Damsgaard,1.0
+FFScout,Brentford,Dango Ouattara,True,Brentford,95.0,O.Dango,1.0
+FFScout,Brentford,Thiago,True,Brentford,106.0,Thiago,1.0
+FFScout,Brighton and Hove Albion,Verbruggen,True,Brighton,109.0,Verbruggen,1.0
+FFScout,Brighton and Hove Albion,Kadioglu,True,Brighton,113.0,F.Kadıoğlu,0.96
+FFScout,Brighton and Hove Albion,Vuskovic,True,Brighton,504.0,Vuskovic,1.0
+FFScout,Brighton and Hove Albion,Struijk,True,Brighton,328.0,Struijk,1.0
+FFScout,Brighton and Hove Albion,Boscagli,True,Brighton,114.0,Boscagli,1.0
+FFScout,Brighton and Hove Albion,Chema Andrés,True,Brighton,639.0,Andrés,0.96
+FFScout,Brighton and Hove Albion,Groß,True,Brighton,124.0,Groß,1.0
+FFScout,Brighton and Hove Albion,Gómez,True,Brighton,127.0,Gomez,1.0
+FFScout,Brighton and Hove Albion,Hinshelwood,True,Brighton,123.0,Hinshelwood,1.0
+FFScout,Brighton and Hove Albion,De Cuyper,True,Brighton,115.0,De Cuyper,1.0
+FFScout,Brighton and Hove Albion,Kostoulas,True,Brighton,138.0,Kostoulas,1.0
+FFScout,Chelsea,Martinez,True,Chelsea,28.0,Martinez,1.0
+FFScout,Chelsea,Palestra,True,Chelsea,152.0,Palestra,1.0
+FFScout,Chelsea,Acheampong,True,Chelsea,151.0,Acheampong,1.0
+FFScout,Chelsea,Colwill,True,Chelsea,149.0,Colwill,1.0
+FFScout,Chelsea,Chavarría,True,Chelsea,583.0,Chavarria,1.0
+FFScout,Chelsea,Moises Caicedo,True,Chelsea,159.0,Caicedo,0.96
+FFScout,Chelsea,Lavia,True,Chelsea,161.0,Lavia,1.0
+FFScout,Chelsea,Estêvão,True,Chelsea,157.0,Estêvão,1.0
+FFScout,Chelsea,Palmer,True,Chelsea,154.0,Palmer,1.0
+FFScout,Chelsea,Neto,True,Chelsea,156.0,Neto,1.0
+FFScout,Chelsea,Rogers,True,Chelsea,40.0,Rogers,1.0
+FFScout,Coventry City,Rushworth,True,Coventry City,110.0,Rushworth,1.0
+FFScout,Coventry City,van Ewijk,True,Coventry City,175.0,van Ewijk,1.0
+FFScout,Coventry City,Amenda,True,Coventry City,182.0,Amenda,1.0
+FFScout,Coventry City,Pinnock,True,Coventry City,91.0,Pinnock,1.0
+FFScout,Coventry City,Mfuni,True,Coventry City,656.0,Mfuni,1.0
+FFScout,Coventry City,Hamer,True,Coventry City,584.0,Hamer,1.0
+FFScout,Coventry City,Yirenkyi,True,Coventry City,575.0,Yirenkyi,1.0
+FFScout,Coventry City,Sakamoto,True,Coventry City,185.0,Sakamoto,1.0
+FFScout,Coventry City,Rudoni,True,Coventry City,183.0,Rudoni,1.0
+FFScout,Coventry City,Mason-Clark,True,Coventry City,186.0,Mason-Clark,1.0
+FFScout,Coventry City,Cherif,True,Coventry City,599.0,Cherif,1.0
+FFScout,Crystal Palace,Henderson,True,Crystal Palace,198.0,Henderson,1.0
+FFScout,Crystal Palace,Richards,True,Crystal Palace,202.0,Richards,1.0
+FFScout,Crystal Palace,Disasi,True,Crystal Palace,153.0,Disasi,1.0
+FFScout,Crystal Palace,Canvot,True,Crystal Palace,203.0,Canvot,1.0
+FFScout,Crystal Palace,Mingueza,True,Crystal Palace,207.0,Mingueza,1.0
+FFScout,Crystal Palace,Wharton,True,Crystal Palace,210.0,Wharton,1.0
+FFScout,Crystal Palace,Kamada,True,Crystal Palace,214.0,Kamada,1.0
+FFScout,Crystal Palace,Chilwell,True,Crystal Palace,643.0,Chilwell,1.0
+FFScout,Crystal Palace,Osorio,True,Crystal Palace,647.0,Osorio,1.0
+FFScout,Crystal Palace,Mateta,True,Crystal Palace,223.0,Mateta,1.0
+FFScout,Crystal Palace,Pino,True,Crystal Palace,211.0,Yeremy,0.96
+FFScout,Everton,Pickford,True,Everton,226.0,Pickford,1.0
+FFScout,Everton,Röhl,True,Everton,246.0,Röhl,1.0
+FFScout,Everton,Tarkowski,True,Everton,229.0,Tarkowski,1.0
+FFScout,Everton,Branthwaite,True,Everton,230.0,Branthwaite,1.0
+FFScout,Everton,Mykolenko,True,Everton,233.0,Mykolenko,1.0
+FFScout,Everton,Hackney,True,Everton,247.0,Hackney,1.0
+FFScout,Everton,Garner,True,Everton,239.0,Garner,1.0
+FFScout,Everton,Dibling,True,Everton,245.0,Dibling,1.0
+FFScout,Everton,Dewsbury-Hall,True,Everton,236.0,Dewsbury-Hall,1.0
+FFScout,Everton,Grealish,True,Everton,238.0,Grealish,1.0
+FFScout,Everton,Barry,True,Everton,249.0,Barry,1.0
+FFScout,Fulham,Leno,True,Fulham,250.0,Leno,1.0
+FFScout,Fulham,Tete,True,Fulham,256.0,Tete,1.0
+FFScout,Fulham,Affengruber,True,Fulham,650.0,Affengruber,1.0
+FFScout,Fulham,Bassey,True,Fulham,257.0,Bassey,1.0
+FFScout,Fulham,Robinson,True,Fulham,254.0,Robinson,1.0
+FFScout,Fulham,Berge,True,Fulham,265.0,Berge,1.0
+FFScout,Fulham,Charles,True,Fulham,580.0,Charles,1.0
+FFScout,Fulham,Zepa,True,Fulham,626.0,Zepa,1.0
+FFScout,Fulham,Manuel Ángel,True,Fulham,636.0,Ángel,0.96
+FFScout,Fulham,Iwobi,True,Fulham,261.0,Iwobi,1.0
+FFScout,Fulham,Rodrigo Muniz,True,Fulham,271.0,Muniz,0.96
+FFScout,Hull City,Tzolakis,True,Hull City,572.0,Tzolakis,1.0
+FFScout,Hull City,Ajayi,True,Hull City,279.0,Ajayi,1.0
+FFScout,Hull City,Egan,True,Hull City,277.0,Egan,1.0
+FFScout,Hull City,Mendy,True,Hull City,586.0,Mendy,1.0
+FFScout,Hull City,Coyle,True,Hull City,280.0,Coyle,1.0
+FFScout,Hull City,Crooks,True,Hull City,289.0,Crooks,1.0
+FFScout,Hull City,Gourna-Douath,True,Hull City,589.0,Gourna-Douath,1.0
+FFScout,Hull City,Slater,True,Hull City,290.0,Slater,1.0
+FFScout,Hull City,Giles,True,Hull City,282.0,Giles,1.0
+FFScout,Hull City,Ansah,True,Hull City,632.0,Ansah,1.0
+FFScout,Hull City,Thomas,True,Hull City,642.0,Thomas,1.0
+FFScout,Ipswich Town,Walton,True,Ipswich Town,300.0,Walton,1.0
+FFScout,Ipswich Town,O'Shea,True,Ipswich Town,304.0,O'Shea,1.0
+FFScout,Ipswich Town,Kipre,True,Ipswich Town,303.0,Kipré,1.0
+FFScout,Ipswich Town,Greaves,True,Ipswich Town,306.0,Greaves,1.0
+FFScout,Ipswich Town,Ouattara,True,Ipswich Town,592.0,Ouattara,1.0
+FFScout,Ipswich Town,Matusiwa,True,Ipswich Town,310.0,Matusiwa,1.0
+FFScout,Ipswich Town,Florentino,True,Ipswich Town,571.0,Florentino,1.0
+FFScout,Ipswich Town,Davis,True,Ipswich Town,305.0,Davis,1.0
+FFScout,Ipswich Town,Fatawu,True,Ipswich Town,315.0,Fatawu,1.0
+FFScout,Ipswich Town,Enciso,True,Ipswich Town,591.0,Enciso,1.0
+FFScout,Ipswich Town,Flemming,True,Ipswich Town,640.0,Flemming,1.0
+FFScout,Leeds United,Trafford,True,Leeds,385.0,Trafford,1.0
+FFScout,Leeds United,Justin,True,Leeds,332.0,Justin,1.0
+FFScout,Leeds United,Elvedi,True,Leeds,598.0,Elvedi,1.0
+FFScout,Leeds United,Muharemovic,True,Leeds,334.0,Muharemović,1.0
+FFScout,Leeds United,Bogle,True,Leeds,330.0,Bogle,1.0
+FFScout,Leeds United,Ampadu,True,Leeds,338.0,Ampadu,1.0
+FFScout,Leeds United,Tanaka,True,Leeds,345.0,Tanaka,1.0
+FFScout,Leeds United,Gudmundsson,True,Leeds,331.0,Gudmundsson,1.0
+FFScout,Leeds United,Longstaff (Sean),True,Leeds,339.0,Longstaff,0.96
+FFScout,Leeds United,Wilson,True,Leeds,260.0,Wilson,1.0
+FFScout,Leeds United,Calvert-Lewin,True,Leeds,346.0,Calvert-Lewin,1.0
+FFScout,Liverpool,Alisson,True,Liverpool,350.0,A.Becker,0.96
+FFScout,Liverpool,Szoboszlai,True,Liverpool,368.0,Szoboszlai,1.0
+FFScout,Liverpool,Jacquet,True,Liverpool,362.0,Jacquet,1.0
+FFScout,Liverpool,Araújo,True,Liverpool,579.0,Araujo,1.0
+FFScout,Liverpool,Kerkez,True,Liverpool,358.0,Kerkez,1.0
+FFScout,Liverpool,Nyoni,True,Liverpool,375.0,Nyoni,1.0
+FFScout,Liverpool,Mac Allister,True,Liverpool,372.0,Mac Allister,1.0
+FFScout,Liverpool,Gakpo,True,Liverpool,367.0,Gakpo,1.0
+FFScout,Liverpool,Wirtz,True,Liverpool,366.0,Wirtz,1.0
+FFScout,Liverpool,Barcola,True,Liverpool,627.0,Barcola,1.0
+FFScout,Liverpool,Isak,True,Liverpool,379.0,Isak,1.0
+FFScout,Manchester City,Donnarumma,True,Man City,384.0,Donnarumma,1.0
+FFScout,Manchester City,Matheus Nunes,True,Man City,389.0,Matheus N.,1.0
+FFScout,Manchester City,Marc Guehi,True,Man City,388.0,Guéhi,1.0
+FFScout,Manchester City,Khusanov,True,Man City,393.0,Khusanov,1.0
+FFScout,Manchester City,Gvardiol,True,Man City,391.0,Gvardiol,1.0
+FFScout,Manchester City,Anderson,True,Man City,481.0,Anderson,1.0
+FFScout,Manchester City,Bouaddi,True,Man City,616.0,Bouaddi,1.0
+FFScout,Manchester City,Ndiaye,True,Man City,237.0,Ndiaye,1.0
+FFScout,Manchester City,Fernández,True,Man City,155.0,Enzo,0.96
+FFScout,Manchester City,Doku,True,Man City,400.0,Doku,1.0
+FFScout,Manchester City,Haaland,True,Man City,411.0,Haaland,1.0
+FFScout,Manchester United,Lammens,True,Man Utd,412.0,Lammens,1.0
+FFScout,Manchester United,Dalot,True,Man Utd,417.0,Dalot,1.0
+FFScout,Manchester United,de Ligt,True,Man Utd,416.0,De Ligt,1.0
+FFScout,Manchester United,Maguire,True,Man Utd,418.0,Maguire,1.0
+FFScout,Manchester United,Shaw,True,Man Utd,423.0,Shaw,1.0
+FFScout,Manchester United,Mainoo,True,Man Utd,432.0,Mainoo,1.0
+FFScout,Manchester United,Andrey Santos,True,Man Utd,162.0,Andrey Santos,1.0
+FFScout,Manchester United,Mount,True,Man Utd,430.0,Mount,1.0
+FFScout,Manchester United,Bruno Fernandes,True,Man Utd,426.0,B.Fernandes,0.8461538461538461
+FFScout,Manchester United,Rashford,True,Man Utd,429.0,Rashford,1.0
+FFScout,Manchester United,Mbeumo,True,Man Utd,427.0,Mbeumo,1.0
+FFScout,Newcastle United,Hornícek,True,Newcastle,567.0,Horníček,1.0
+FFScout,Newcastle United,Miley,True,Newcastle,659.0,Miley,1.0
+FFScout,Newcastle United,Thiaw,True,Newcastle,445.0,Thiaw,1.0
+FFScout,Newcastle United,Burn,True,Newcastle,448.0,Burn,1.0
+FFScout,Newcastle United,Lewis Hall,True,Newcastle,449.0,Hall,1.0
+FFScout,Newcastle United,González,True,Newcastle,405.0,N.Gonzalez,0.96
+FFScout,Newcastle United,Joelinton,True,Newcastle,458.0,Joelinton,1.0
+FFScout,Newcastle United,Murphy (Jacob),True,Newcastle,,,0.6
+FFScout,Newcastle United,Ramsey (Jacob),True,Newcastle,456.0,J.Ramsey,0.96
+FFScout,Newcastle United,Barnes,True,Newcastle,453.0,Barnes,1.0
+FFScout,Newcastle United,Fernandez-Pardo,True,Newcastle,634.0,Fernandez-Pardo,1.0
+FFScout,Nottingham Forest,Sels,True,Nott'm Forest,467.0,Sels,1.0
+FFScout,Nottingham Forest,Jair,True,Nott'm Forest,474.0,Jair Cunha,0.96
+FFScout,Nottingham Forest,Milenkovic,True,Nott'm Forest,471.0,Milenković,1.0
+FFScout,Nottingham Forest,Diomande,True,Nott'm Forest,581.0,Diomande,1.0
+FFScout,Nottingham Forest,Muñoz,True,Nott'm Forest,201.0,Muñoz,1.0
+FFScout,Nottingham Forest,Yates,True,Nott'm Forest,489.0,Yates,1.0
+FFScout,Nottingham Forest,Schlager,True,Nott'm Forest,558.0,Schlager,1.0
+FFScout,Nottingham Forest,Williams,True,Nott'm Forest,469.0,N.Williams,0.96
+FFScout,Nottingham Forest,Ndoye,True,Nott'm Forest,483.0,Ndoye,1.0
+FFScout,Nottingham Forest,Gibbs-White,True,Nott'm Forest,480.0,Gibbs-White,1.0
+FFScout,Nottingham Forest,Delap,True,Nott'm Forest,167.0,Delap,1.0
+FFScout,Sunderland,Roefs,True,Sunderland,529.0,Roefs,1.0
+FFScout,Sunderland,Mukiele,True,Sunderland,533.0,Mukiele,1.0
+FFScout,Sunderland,Danso,True,Sunderland,501.0,Danso,1.0
+FFScout,Sunderland,O'Nien,True,Sunderland,539.0,O'Nien,1.0
+FFScout,Sunderland,Meunier,True,Sunderland,541.0,Meunier,1.0
+FFScout,Sunderland,Hume,True,Sunderland,534.0,Hume,1.0
+FFScout,Sunderland,Ahoka,True,Sunderland,613.0,Ahoka,1.0
+FFScout,Sunderland,Reinildo,True,Sunderland,536.0,Reinildo,1.0
+FFScout,Sunderland,Rigg,True,Sunderland,548.0,Rigg,1.0
+FFScout,Sunderland,Nilson Angulo,True,Sunderland,551.0,N.Angulo,1.0
+FFScout,Sunderland,Brobbey,True,Sunderland,552.0,Brobbey,1.0
+FFScout,Tottenham Hotspur,Kinsky,True,Spurs,496.0,Kinsky,1.0
+FFScout,Tottenham Hotspur,Porro,True,Spurs,499.0,Pedro Porro,0.96
+FFScout,Tottenham Hotspur,van Hecke,True,Spurs,112.0,Van Hecke,1.0
+FFScout,Tottenham Hotspur,van de Ven,True,Spurs,503.0,Van de Ven,1.0
+FFScout,Tottenham Hotspur,Destiny Udogie,True,Spurs,506.0,Udogie,1.0
+FFScout,Tottenham Hotspur,Tonali,True,Spurs,455.0,Tonali,1.0
+FFScout,Tottenham Hotspur,Bentancur,True,Spurs,516.0,Bentancur,1.0
+FFScout,Tottenham Hotspur,Kudus,True,Spurs,512.0,Kudus,1.0
+FFScout,Tottenham Hotspur,Maddison,True,Spurs,515.0,Maddison,1.0
+FFScout,Tottenham Hotspur,Tel,True,Spurs,514.0,Tel,1.0
+FFScout,Tottenham Hotspur,Solanke,True,Spurs,526.0,Solanke,1.0

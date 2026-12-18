@@ -176,3 +176,15 @@ def test_external_prior_matching_drops_suzuki_false_positive():
 
     matched = match_external_priors(fallback, external)
     assert matched.empty
+
+
+def test_saved_forecast_deadline_and_filename(tmp_path):
+    from src.evaluation import save_projection_snapshot, evaluate_saved_predictions
+    from datetime import datetime, timezone, timedelta
+    import pytest
+    p = pd.DataFrame({'Player ID':[1], 'GW':[5], 'xPts Model':[2.], 'Effective Mins':[60.]})
+    a = pd.DataFrame({'Player ID':[1], 'total_points':[3.], 'minutes':[62.], 'starts':[1]})
+    with pytest.raises(ValueError):
+        save_projection_snapshot(p,tmp_path,5,(datetime.now(timezone.utc)-timedelta(days=1)).isoformat())
+    save_projection_snapshot(p,tmp_path,5,(datetime.now(timezone.utc)+timedelta(days=1)).isoformat())
+    assert evaluate_saved_predictions(tmp_path,[(5,a)]).iloc[0]['GW']==5

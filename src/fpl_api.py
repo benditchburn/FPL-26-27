@@ -40,8 +40,8 @@ def get_gameweek_state(bootstrap: dict | None = None) -> dict:
     }
 
 
-def fetch_current_players():
-    data = fetch_bootstrap()
+def fetch_current_players(bootstrap=None):
+    data = fetch_bootstrap() if bootstrap is None else bootstrap
 
     teams = {
         team["id"]: team["name"]

@@ -8,19 +8,24 @@ import numpy as np
 import pandas as pd
 
 
-SNAPSHOT_RE = re.compile(r"^gw(\\d{2})\\.csv$")
+SNAPSHOT_RE = re.compile(r"^gw(\d{2})\.csv$")
 
 
 def save_projection_snapshot(
     xpts_horizon: pd.DataFrame,
     prediction_dir: Path,
     start_gw: int,
+    deadline_utc: str | None = None,
 ) -> Path:
     """Save the latest pre-deadline projection for one gameweek.
 
     Repeated runs for the same planning GW overwrite the prior snapshot, so
     the latest model state becomes the version evaluated after the event.
     """
+    now = datetime.now(timezone.utc)
+    deadline = pd.to_datetime(deadline_utc,utc=True,errors="coerce")
+    if pd.isna(deadline) or now >= deadline:
+        raise ValueError("A verified future deadline is required to save a pre-deadline forecast")
     prediction_dir = Path(prediction_dir)
     prediction_dir.mkdir(parents=True, exist_ok=True)
 
@@ -45,9 +50,10 @@ def save_projection_snapshot(
     out.insert(
         0,
         "Projection Timestamp UTC",
-        datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        now.isoformat(timespec="seconds"),
     )
 
+    out.insert(1, "Deadline UTC", deadline_utc)
     path = prediction_dir / f"gw{int(start_gw):02d}.csv"
     out.to_csv(path, index=False)
     return path
@@ -166,6 +172,14 @@ def evaluate_saved_predictions(
             continue
 
         snapshot = pd.read_csv(path)
+        # Legacy files without a verified deadline cannot establish that a
+        # forecast was actually made before the deadline.
+        if not {"Projection Timestamp UTC", "Deadline UTC"}.issubset(snapshot):
+            continue
+        ts = pd.to_datetime(snapshot["Projection Timestamp UTC"], utc=True, errors="coerce")
+        dl = pd.to_datetime(snapshot["Deadline UTC"], utc=True, errors="coerce")
+        if not (ts.notna() & dl.notna() & ts.lt(dl)).all():
+            continue
         metrics = evaluate_projection_snapshot(snapshot, event)
         rows.append({"GW": gw, **metrics})
 
