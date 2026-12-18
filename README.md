@@ -174,3 +174,22 @@ without additional work.
 See `research/sprint1/REPORT.md` for the evaluated baseline, known limitations,
 and proposed next experiment. Results are versioned separately from the live
 notebook. Local scratch runs belong under `runs/`.
+
+## Sprint 2 expected-minutes research
+
+`src/selection_minutes.py` separates starts, substitute appearances and DNP,
+with one expected GK and ten expected outfield starters per club. M1 (shrunk
+historical frequency), M2 (recency-weighted frequency), M3 (regularised rolling
+logistic model), and M4 (M3 plus complete predicted XI votes) are available
+through the research CLI. M0 remains the default to preserve Sprint 1 and the
+weekly notebook.
+
+```bash
+OPENBLAS_NUM_THREADS=1 python -m src.selection_research --output runs/sprint2
+OPENBLAS_NUM_THREADS=1 python -m src.research_run --refresh --inputs runs/new_inputs --output runs/new_results --selection-model M3
+```
+
+Use a fresh directory for every capture/run. On M4 historical replay without
+archived source evidence, M4 reduces to M3. See
+`research/sprint2/REPORT.md` for the chronological scores, separate GW1
+archive sensitivity, prospective forecast, limitations and promotion criteria.

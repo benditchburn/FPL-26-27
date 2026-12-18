@@ -57,7 +57,7 @@ def capture_lineups(inputs, gw, players):
         (inputs/'market_overrides.csv').write_bytes(market.read_bytes())
 
 
-def run(inputs,output):
+def run(inputs,output,selection_model="M0"):
     output.mkdir(parents=True,exist_ok=True)
     if any(output.iterdir()):
         raise ValueError("Output directory must be empty to preserve existing forecasts")
@@ -85,7 +85,16 @@ def run(inputs,output):
         try: matches.append(pd.read_csv(inputs/f'{name}.csv'))
         except (FileNotFoundError,pd.errors.EmptyDataError): matches.append(empty)
     market=combine_market_odds(model['Market_Odds'],load_market_overrides(inputs/'market_overrides.csv'))
-    current,fx,fit,consensus=project(model,live,hist,team,ext,events,fixtures,market,start,4,matches,calibrator)
+    def forecast(players, past, schedule, odds, gw, weeks, sources):
+        if selection_model == 'M0':
+            return project(model,players,hist,team,ext,past,schedule,odds,gw,weeks,sources,calibrator)
+        from src.selection_minutes import SelectionHistory, horizon
+        history=SelectionHistory(players,hist,past,gw,preseason['Player ID'])
+        def builder(consensus, baseline):
+            return {selection_model:horizon(history,consensus,selection_model,gw,min(38,gw+weeks-1),'M3')}
+        return project(model,players,hist,team,ext,past,schedule,odds,gw,weeks,sources,calibrator,
+                       minutes_variants=builder)[selection_model]
+    current,fx,fit,consensus=forecast(live,events,fixtures,market,start,4,matches)
     current.to_csv(output/'current_projection.csv',index=False);
     from src.evaluation import save_projection_snapshot
     # A rerun of frozen inputs after deadline is reproducible, not a fresh forecast.
@@ -100,7 +109,7 @@ def run(inputs,output):
     for g,actual in events:
         past=[(w,e) for w,e in events if w<g]
         schedule=pd.concat([fixtures[fixtures.GW.lt(g)],model['Fixtures'][model['Fixtures'].GW.eq(g)]],ignore_index=True)
-        pred,pfx,_,_=project(model,preseason,hist,team,ext,past,schedule,model['Market_Odds'],g,1,[empty]*3,calibrator)
+        pred,pfx,_,_=forecast(preseason,past,schedule,model['Market_Odds'],g,1,[empty]*3)
         scored.append(score_players(pred,actual,preseason,past,hist))
         scored_fx.append(score_fixtures(pfx,fixtures[fixtures.GW.eq(g)]))
         print('Replayed GW',g,len(scored[-1]),flush=True)
@@ -109,7 +118,7 @@ def run(inputs,output):
     summarize(detail).to_csv(output/'metrics.csv',index=False)
     files=[p for p in inputs.iterdir() if p.is_file()]+[WORKBOOK,DATA/'cache/minute_history_2025_26.csv',DATA/'cache/fotmob_attack_history_2025_26.csv',DATA/'team_strength_25_26.csv']
     manifest={'baseline_commit':BASELINE_COMMIT,'run_utc':datetime.now(timezone.utc).isoformat(),'planning_gw':start,'last_finished_gw':end,'deadline_utc':deadline,
-              'mode':'historical reconstruction (not original pre-deadline forecasts)', 'fixture_metric_n':len(team_detail),'unresolved_played_for_club_rows':len(unresolved),'unresolved_xg':float(unresolved.expected_goals.sum()),
+              'mode':'historical reconstruction (not original pre-deadline forecasts)', 'selection_model':selection_model, 'historical_lineup_evidence':'none (M4 reduces to M3)', 'fixture_metric_n':len(team_detail),'unresolved_played_for_club_rows':len(unresolved),'unresolved_xg':float(unresolved.expected_goals.sum()),
               'fixture_poisson_deviance':team_detail['Poisson Deviance'].mean(),'fixture_cs_brier':team_detail['CS Brier'].mean(),
               'code_sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((ROOT/'src').glob('*.py'))},
               'inputs_sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in files},
@@ -119,6 +128,6 @@ def run(inputs,output):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(); p.add_argument('--inputs',type=Path,required=True); p.add_argument('--output',type=Path,required=True); p.add_argument('--refresh',action='store_true'); a=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument('--inputs',type=Path,required=True); p.add_argument('--output',type=Path,required=True); p.add_argument('--refresh',action='store_true'); p.add_argument('--selection-model',choices=['M0','M1','M2','M3','M4'],default='M0'); a=p.parse_args()
     if a.refresh: capture(a.inputs)
-    run(a.inputs,a.output)
+    run(a.inputs,a.output,a.selection_model)
